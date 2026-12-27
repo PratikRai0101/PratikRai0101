@@ -15,4 +15,4 @@ a few things i've made, more in pinned repos:
 
 when i'm not coding i'm usually watching f1, reading, or making short animated films.
 
-[pratikrai.dev](https://www.pratikrai.dev) · [x](https://x.com/pratikkk) · [linkedin](https://linkedin.com/in/pratikrai0101) · [resume](https://www.pratikrai.dev/PratikRaiResume.pdf) · [email](mailto:raipratik0101@gmail.com)
+[pratikrai.dev](https://www.pratikrai.dev) · [x](https://x.com/pratikkk) · [linkedin](https://linkedin.com/in/pratikrai0101) · [youtube](https://www.youtube.com/@pratikkk_dev) · [resume](https://www.pratikrai.dev/PratikRaiResume.pdf) · [email](mailto:raipratik0101@gmail.com)

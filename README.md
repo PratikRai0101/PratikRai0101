@@ -16,3 +16,8 @@ a few things i've made, more in pinned repos:
 when i'm not coding i'm usually watching f1, reading, or making short animated films.
 
 [pratikrai.dev](https://www.pratikrai.dev) · [x](https://x.com/pratikkk) · [linkedin](https://linkedin.com/in/pratikrai0101) · [youtube](https://www.youtube.com/@pratikkk_dev) · [resume](https://www.pratikrai.dev/PratikRaiResume.pdf) · [email](mailto:raipratik0101@gmail.com)
+
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.pratikrai.dev/api/gh-views.svg?theme=light" />
+  <img src="https://www.pratikrai.dev/api/gh-views.svg?theme=dark" alt="profile views" height="24" />
+</picture>
